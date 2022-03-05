@@ -14,4 +14,12 @@ In This Notebook I'll try to answer this Question:
 
 ![image](https://user-images.githubusercontent.com/61738617/156897780-47cd1939-ef1e-4655-ae3f-af1d16763291.png)
 
+3-How many survivors?
+
+![image](https://user-images.githubusercontent.com/61738617/156897901-ca457314-cf70-42af-a199-45da42da8f6f.png)
+
+
+
+
+
 
